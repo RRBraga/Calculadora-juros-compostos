@@ -1,0 +1,5 @@
+{
+  "name": "Calcular juros compostos",
+  "description": "A compound interest calculator to simulate investments. Features a fixed header, defaults the investment term to months, and includes an explanatory card about how compound interest works.",
+  "requestFramePermissions": []
+}
